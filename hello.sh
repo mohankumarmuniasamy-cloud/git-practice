@@ -1,5 +1,5 @@
 #!/bin/bash
 echo "welcome to devops" 
 df -h
-du -sh
+df -h /
 echo "Edited on github"
