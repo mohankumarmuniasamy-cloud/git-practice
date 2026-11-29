@@ -1,5 +1,6 @@
 #!/bin/bash
 # Purpose: basic server health checks
+# Purpose: basic server health checks
 echo "welcome to devops" 
 df -h
 du -sh
