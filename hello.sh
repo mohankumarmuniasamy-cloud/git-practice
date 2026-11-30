@@ -11,4 +11,3 @@ echo "Edited on github"
 # test
 echo "feature work"
 echo "useful fix"
-# direct push test
